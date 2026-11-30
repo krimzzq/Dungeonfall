@@ -9,11 +9,8 @@
 На Ubuntu открой терминал в папке с `main.py` и `requirements.txt` и выполни:
 
 ```bash
-sudo apt update
-sudo apt install -y python3-full
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python main.py
+chmod +x Play-Dungeonfall.sh
+./Play-Dungeonfall.sh
 ```
 
 При повторных запусках достаточно `.venv/bin/python main.py`. Если предпочитаешь установленный отдельно Python 3.14, подставь `python3.14` вместо `python3` при создании окружения. Сборка проверена с Python 3.14.7 и Pygame CE 2.5.8.
